@@ -124,7 +124,7 @@ let S;
 try{S=JSON.parse(localStorage.getItem(K)||'null')}catch(e){}
 S=S||{acc:{BCA:0,Cash:0},bud:[NT,'Makan','Transport','Tabungan'],tx:[],void:[],set:{m:'dark',t:'emas',url:''},ts:0};
 /* URL Apps Script: isi di sini supaya tidak perlu dimasukkan lagi di tiap perangkat */
-const DEF_URL='';
+const DEF_URL='https://script.google.com/macros/s/AKfycbx3KCm6gshBMbwG_Fe-wyRHSrUjvA8Bwzd90neFDwBcOcLon_OapxWwRCcCEOVjG674AA/exec';
 try{const u=new URLSearchParams(location.search).get('u');if(u){S.set.url=u;persist();history.replaceState(null,'',location.pathname)}}catch(e){}
 if(!S.set.url&&DEF_URL)S.set.url=DEF_URL;
 let F={type:'out',acc:'Cash',rows:[{b:S.bud[1]||NT,a:0}]};
